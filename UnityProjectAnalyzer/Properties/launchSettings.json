@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "UnityProjectAnalyzer": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\ionut\\Downloads\\TestCase01\\TestCase01\" \"D:\\Internhispuri Jetbrain\\Internship Unity\\UnityInternshipjetbrains\\Test_output\""
+    }
+  }
+}
